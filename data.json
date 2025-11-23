@@ -1,0 +1,306 @@
+[
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca JavaScript declarativa, eficiente e flexível para criar interfaces de usuário baseadas em componentes.",
+    "dataCriacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "biblioteca",
+      "frontend",
+      "UI",
+      "Facebook"
+    ]
+  },
+  {
+    "nome": "Go (Golang)",
+    "descricao": "Linguagem de programação compilada, tipada estaticamente, desenvolvida pelo Google, focada em concorrência e performance.",
+    "dataCriacao": "2009",
+    "link": "https://golang.org/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "Google",
+      "sistemas"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para desenvolver, enviar e executar aplicações dentro de contêineres isolados e leves.",
+    "dataCriacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "DevOps",
+      "conteinerização",
+      "ferramenta",
+      "virtualização"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema open-source para automatizar a implantação, escala e gerenciamento de aplicações em contêineres.",
+    "dataCriacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "DevOps",
+      "infraestrutura",
+      "clusters"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, projetado para escalabilidade e desenvolvimento ágil.",
+    "dataCriacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "documento",
+      "persistência"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo de JavaScript para construir interfaces de usuário, conhecido por sua facilidade de aprendizado e integração.",
+    "dataCriacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "UI",
+      "JavaScript"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework de desenvolvimento front-end de código aberto, mantido pelo Google, focado em aplicações de página única (SPA) complexas.",
+    "dataCriacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "TypeScript",
+      "Google"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados objeto-relacional open-source focado em extensibilidade e conformidade com padrões.",
+    "dataCriacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "SQL",
+      "relacional",
+      "open-source"
+    ]
+  },
+  {
+    "nome": "AWS",
+    "descricao": "Amazon Web Services, a plataforma de nuvem mais abrangente e amplamente adotada do mundo.",
+    "dataCriacao": "2006",
+    "link": "https://aws.amazon.com/",
+    "tags": [
+      "nuvem",
+      "provedor",
+      "infraestrutura",
+      "PaaS",
+      "IaaS"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído, amplamente usado para rastrear mudanças no código-fonte durante o desenvolvimento de software.",
+    "dataCriacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "SCM",
+      "desenvolvimento"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução de JavaScript open-source e cross-platform, usado principalmente para desenvolvimento de servidores e aplicações de rede.",
+    "dataCriacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "ambiente de execução",
+      "backend",
+      "servidor",
+      "assíncrono"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída, utilizada para construir pipelines de dados em tempo real e aplicações de streaming.",
+    "dataCriacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "big data",
+      "distributed system"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar infraestrutura em nuvem usando código declarativo.",
+    "dataCriacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "IaC",
+      "DevOps",
+      "ferramenta",
+      "HashiCorp"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados para APIs desenvolvida pelo Facebook, oferecendo uma alternativa mais eficiente ao REST.",
+    "dataCriacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "linguagem de consulta",
+      "API",
+      "backend",
+      "dados"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset tipado estaticamente de JavaScript que compila para JavaScript simples e adiciona tipagem opcional.",
+    "dataCriacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "superset",
+      "tipagem estática",
+      "Microsoft"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "Kit de desenvolvimento de UI do Google para construir aplicações nativas e multiplataforma a partir de um único código-base.",
+    "dataCriacao": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "framework",
+      "mobile",
+      "cross-platform",
+      "Google",
+      "UI"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Banco de dados em memória de código aberto, usado como cache, broker de mensagens e armazenamento de chave-valor.",
+    "dataCriacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "chave-valor",
+      "persistência em memória"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação de sistemas focada em segurança, velocidade e concorrência, garantindo segurança de memória sem garbage collector.",
+    "dataCriacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "segurança",
+      "concorrência"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless orientado a eventos da AWS, que executa código em resposta a eventos sem provisionamento de servidores.",
+    "dataCriacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "computação em nuvem",
+      "FaaS",
+      "AWS"
+    ]
+  },
+  {
+    "nome": "Apache Spark",
+    "descricao": "Motor unificado de análise para processamento de dados em grande escala, focando em velocidade e facilidade de uso.",
+    "dataCriacao": "2014",
+    "link": "https://spark.apache.org/",
+    "tags": [
+      "big data",
+      "processamento de dados",
+      "análise",
+      "cluster"
+    ]
+  },
+  {
+    "nome": "Linux",
+    "descricao": "Família de sistemas operacionais open-source baseados no kernel Linux, amplamente utilizado em servidores e infraestrutura.",
+    "dataCriacao": "1991",
+    "link": "https://www.linuxfoundation.org/",
+    "tags": [
+      "sistema operacional",
+      "kernel",
+      "open-source",
+      "servidores"
+    ]
+  },
+  {
+    "nome": "Tailwind CSS",
+    "descricao": "Framework CSS utilitário que permite construir designs rapidamente, aplicando classes diretamente no markup HTML.",
+    "dataCriacao": "2017",
+    "link": "https://tailwindcss.com/",
+    "tags": [
+      "framework CSS",
+      "frontend",
+      "design",
+      "utilitário"
+    ]
+  },
+  {
+    "nome": "Jest",
+    "descricao": "Framework de testes de JavaScript mantido pelo Facebook, focado em simplicidade e suporte a testes de unidade.",
+    "dataCriacao": "2014",
+    "link": "https://jestjs.io/",
+    "tags": [
+      "framework de testes",
+      "JavaScript",
+      "frontend",
+      "unit testing"
+    ]
+  },
+  {
+    "nome": "Scrum",
+    "descricao": "Framework ágil para gerenciamento de projetos complexos, conhecido por suas iterações curtas (Sprints).",
+    "dataCriacao": "1990",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia ágil",
+      "gestão de projetos",
+      "framework",
+      "desenvolvimento de software"
+    ]
+  },
+  {
+    "nome": "Microsoft Azure",
+    "descricao": "Plataforma de computação em nuvem da Microsoft, oferecendo serviços como IaaS, PaaS e SaaS.",
+    "dataCriacao": "2010",
+    "link": "https://azure.microsoft.com/",
+    "tags": [
+      "nuvem",
+      "provedor",
+      "Microsoft",
+      "IaaS",
+      "PaaS"
+    ]
+  }
+]
